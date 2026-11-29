@@ -30,14 +30,21 @@ After the combat the unusual stone facade on the wall fades from view and the re
 
 ## NPCs Encountered
 
-- 
+- Two unnamed duergar — spotted [[D'mia Vuurhand|Dmia]] despite her invisibility, shut the door and shouted for the guards
+- Hobgoblins — the ones the office had been hiding; their muddy footprints led to the mansion
+- Guards of the [[Heart of the Polis|heart of the polis]] — called by the duergar, no direct confrontation yet
 
 ## Loot & Rewards
 
-- 
+- Signet ring — ornate silver with an inlaid diamond engraved with a spiral tower, found in a desk drawer in the mansion's study; it resonates with the abjuration-locked door and opens it
 
 > [!note]- Hooks for Next Session
-> 
+> The elevator carried the party down beneath the mansion, where examples of the same plant from the warehouse crate and embedded in the [[Girralon]] bodies are being kept — what is being grown down there, and by whom?
+> Whose crest is the spiral tower on the signet ring? It opened this door — possibly others in the [[Heart of the Polis|heart of the polis]].
+> Is this mansion the [[Cannoth Estate]] the egg was meant to be delivered to in [[Ivandra]]'s note? If so the party may have just broken into the wrong place at exactly the wrong time.
+> The alarm is raised in the restricted district — getting out may be harder than getting in was.
+> The [[Eladrin]] basin puzzle is still unsolved — the wrong blood/water order produced animated armor; the poem's true answer may guard something else.
+> [[Ganymede]] is still waiting at [[Hazelnuts]] for evidence warranting an official investigation into the shutdown — the plant, the ring, and the warehouse connection may finally be it.
 
 %% AutoTag button: runs .scripts/tag_entities.py --apply against this note, via the "Tag Entities" shell command in .obsidian/plugins/obsidian-shellcommands/data.json (user-owned config, id g5z3njeko3). Asks for confirmation before each run since --apply writes to the note.
 
