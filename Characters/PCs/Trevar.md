@@ -22,5 +22,7 @@ Huge muscley guy but actually a warlock. Has a creepy book he always reads and c
 ## Relationships
 
 
+
+
 > [!note]- GM Secrets & Hooks
 > 
