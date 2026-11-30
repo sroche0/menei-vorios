@@ -5,6 +5,9 @@ session: 7
 date: 2026-11-29
 pcs:
   -
+local-aliases:
+  - "wolf -> Girralon"
+  - "wolves -> Girralon"
 ---
 
 %% Recap goes here: first-person, in-character, present as it happened (typos and all — this is a player's voice, not prose to be polished). Break out any fight inline with a "### Combat" subheading and turn-by-turn bullets, same as previous sessions.
@@ -20,7 +23,13 @@ At the end of the path to the left we see a black door with red veins of some ot
 
 We figure out the order to light and extinguish the candles so they are all unlit at once. the drawer pops open. Inside is a similar ring to the signet ring from the upper floor, and a plain looking iron key. Dmia takes the second ring and i grab the key. Dmia decides to open the iron maiden before we leave and a human skeleton falls out. Whoever it was they died a long time ago. 
 
-We go back to the other door with the 2 signet rings and they disable the magic seal on the door. It opens and we enter the hallway behind it. We travel down a ways until it lets out into a large chamber, larger then the torchlight is able to reach. Just at the edge of the torchlight we can see a crate, very similar to the ones from the warehouse
+We go back to the other door with the 2 signet rings and they disable the magic seal on the door. It opens and we enter the hallway behind it. We travel down a ways until it lets out into a large chamber, larger then the torchlight is able to reach. Just at the edge of the torchlight we can see a crate, very similar to the ones from the warehouse. Raya notices a grinding sound similar to the elevator coming from directly above us. She slips into the darkness to scout ahead and notices some catwalks up near the ceiling and a couple more crates. There are also more blood trails on the floor leading into the center of the chamber.
+
+We hear a belabored moan coming from down a passageway on the far side of the chamber. We decided to head down to try to help whatever poor bastard its coming from. As we head down the hallway we see cells with iron bars. The first ones we pass have skeletons in it but we do find the ource of the moans. Its a very large human man who has clearly been in here a long time. He initially thinks we're ghosts or hallucinations. Dmia heals him with healing word to stabilize him a bit as he seems in terrible shape. 
+
+He tells us his family has been murdered in a conspiracy orchestrated by his uncle. He asks where we are and seems shocked that we're in [[Toudromi]] in the south. He says he is from Kyktus in the northern mountains. His name is [[Myktos Tonchyron]].  I let him out of the cell and give him my old glaive when he asks for a weapon. He thanks us and goes to leave but raya convinces him that he should stick with us. He agrees to stay with us until we we guide him out of the this complex and to the surface. I pop the top off the nearest crate using a crowbar i borrowed from raya and its full of weapons and armor. As i start to look through the crate we hear growling coming from above the door we came in through
+
+We see [[Ivandra]] on the catwalk with 3 large wolves that look as though they are made of thorns, just like the wolf we fought in the temple where the ankh egg was. She starts monologuing about how we were supposed to die and we're disrupting her [[master's]] plans at his estate. She says her master is so close to achieving ascension and freeing himself from his "mortal curse". She tells calls trevar her masters spy and then that slippery bitch turned on us immediately. She tells him to catch the next boat to Adeledius, their master's final destination 
 
 ## NPCs Encountered
 
