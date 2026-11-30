@@ -6,8 +6,8 @@ date: 2026-11-29
 pcs:
   -
 local-aliases:
-  - "wolf -> Girralon"
-  - "wolves -> Girralon"
+  - "wolf -> Thorn Wolf"
+  - "wolves -> Thorn Wolf"
 ---
 
 %% Recap goes here: first-person, in-character, present as it happened (typos and all — this is a player's voice, not prose to be polished). Break out any fight inline with a "### Combat" subheading and turn-by-turn bullets, same as previous sessions.
@@ -30,6 +30,17 @@ We hear a belabored moan coming from down a passageway on the far side of the ch
 He tells us his family has been murdered in a conspiracy orchestrated by his uncle. He asks where we are and seems shocked that we're in [[Toudromi]] in the south. He says he is from Kyktus in the northern mountains. His name is [[Myktos Tonchyron]].  I let him out of the cell and give him my old glaive when he asks for a weapon. He thanks us and goes to leave but raya convinces him that he should stick with us. He agrees to stay with us until we we guide him out of the this complex and to the surface. I pop the top off the nearest crate using a crowbar i borrowed from raya and its full of weapons and armor. As i start to look through the crate we hear growling coming from above the door we came in through
 
 We see [[Ivandra]] on the catwalk with 3 large wolves that look as though they are made of thorns, just like the wolf we fought in the temple where the ankh egg was. She starts monologuing about how we were supposed to die and we're disrupting her [[master's]] plans at his estate. She says her master is so close to achieving ascension and freeing himself from his "mortal curse". She tells calls trevar her masters spy and then that slippery bitch turned on us immediately. She tells him to catch the next boat to Adeledius, their master's final destination 
+
+Trevar goes down immediately, Raya fucked him up good from cover before we even really got going. Then Crimini finished him off. Myktos attacked one of the wolves and somehow channeled dark burgundy fire through my glaive while he did it.  We kill the 3 wolves fairly quickly but trevar failed his saving throws and died for good. Dmia was not able to save him in time though she tried. 
+
+Going through the crates in the room after the combat we find:
+-  aset of scale mail armor (taken by Tie)
+- 200 gold
+- 4 rings that 
+	- one has 10 rubies inlaid in that are engraved like roses. it is a "ring of twisted blooms" which lets you store hit die at a long rest to use later.
+- a very ornate looking falchion that looks very valuable. 
+- a gold necklace with a moonstone. 
+- a scroll of thornwhip
 
 ## NPCs Encountered
 
