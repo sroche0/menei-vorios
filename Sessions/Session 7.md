@@ -14,7 +14,13 @@ local-aliases:
   - "shrine -> Shrine of Thandrios"
 This only affects this note. It's a flat list (not a mapping) so Obsidian's Properties panel doesn't flag it as a type mismatch. Omit the field entirely when not needed. %%
 
+We go down the elevator. As we descend the only light remaining is the torchlight from our torch. As we reach the bottom the elevator comes to a stop in a medium sized chamber with 2 pathways branching off it. We notice streaks of blood on the ground between the the two branching pathways, from the amount it has to be from dragging bodies and from the look of it some of the stains are very old and some are fairly new.
 
+At the end of the path to the left we see a black door with red veins of some other material in it. [[Trevar]] detects abjuration magic coming from the door. As we approach the door we see 2 small divots above the door handles. I try to open the door and my hand goes cold immediately and the door doesnt budge. We head down the other path and see another similar door but without the red veins. It also doesnt seem magically sealed and we open it. Behind the door is a sort of study with what looks like torture devices. Theres a table with manacles, an iron maiden and a bunch of ...tools... on a table. Theres a desk with a platter that 5 candles spaced out on it. One of them is burning. The desk has a drawer with no handle that we cant get open, [[Trevar|trevar]] and [[Crimini|crimini]] think its closed by some sort of puzzle mechanism related to the candles.
+
+We figure out the order to light and extinguish the candles so they are all unlit at once. the drawer pops open. Inside is a similar ring to the signet ring from the upper floor, and a plain looking iron key. Dmia takes the second ring and i grab the key. Dmia decides to open the iron maiden before we leave and a human skeleton falls out. Whoever it was they died a long time ago. 
+
+We go back to the other door with the 2 signet rings and they disable the magic seal on the door. It opens and we enter the hallway behind it. We travel down a ways until it lets out into a large chamber, larger then the torchlight is able to reach. Just at the edge of the torchlight we can see a crate, very similar to the ones from the warehouse
 
 ## NPCs Encountered
 
