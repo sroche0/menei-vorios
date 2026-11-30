@@ -42,6 +42,10 @@ Going through the crates in the room after the combat we find:
 - a gold necklace with a moonstone. 
 - a scroll of thornwhip
 
+We decide to try to take the elevator that [[Ivandra]] fled via. While we're walking up the catwalk to it [[Dmia]] pulls [[Myktos]] aside to ask him something about his magic. Apparently [[Myktos]]' family gets their magic from [[Erorous]], a god of discipline and martial ability.
+
+We take the elevator up which leads to a round chamber with spiral stairs going up towards another lever at a door. We ascend and pull the lever and hear a grinding noise and rushing water. We've come out of the fountain in the yard of the mansion. Myktos thanks us for freeing him and walks off despite our warnings about the [[heart of the polis]]
+
 ## NPCs Encountered
 
 - 
