@@ -43,7 +43,7 @@ There is a sarcophagus on the side of the room that we manage to pry open. Withi
 
 We insert the peg in turn into slots that match the [[Alseed|alseed]], [[Lumpad|lumpad]], and [[Naiad|naiad]] and ring the gong the appropriate amount of times. The mural descends with a grinding sound revealing a chamber and descending path. We move into the room and the mural raises back up behind us. There is a door on the other side of the revealed room
 
-[[Eltimaine]] detects necromantic energy on the other side of the door. We open it and see a few [[darklings]] in front of a nymph like statues holding the egg we are looking for. Off to the side there is a large wolflike creature with a vine coming out of it. There are also several twig like creatures in front of it
+[[Eltimaine]] detects necromantic energy on the other side of the door. We open it and see a few [[darklings]] in front of a nymph like statues holding the egg we are looking for. Off to the side there is a large [[Thorn Wolf|wolflike creature]] with a vine coming out of it. There are also several twig like creatures in front of it
 
 It was a tough fight where multiple of us were downed but we managed to disrupt the ritual the [[darklings]] were trying perform and return to the dig site with the egg and 1 darkling shaman in captivity. [[Ivandra]] was no longer outside where we left
 

@@ -7,7 +7,7 @@ aliases:
 player: Garrett
 race: Half elf
 class: Warlock
-status: alive
+status: retired
 ---
 
 > [!quote]
@@ -19,6 +19,7 @@ Half elven warlock
 
 ## Backstory
 
+Retired after [[Session 0]]. Later-session recap mentions of "Kentucky" are a mix-up — those actions were [[Trevar]]'s.
 
 ## Relationships
 
